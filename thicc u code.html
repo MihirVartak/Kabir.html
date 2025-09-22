@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>SANT KABIR </title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+            background-color: aquamarine;
+        }
+
+        input {
+            padding: 10px;
+            margin: 10px;
+            width: 300px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        h2 {
+            color: darkcyan;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        #output {
+            margin-top: 20px;
+            font-size: 24px;
+            color: red;
+        }
+
+      
+    </style>
+</head>
+
+<body>
+    <h2>KARIB W</h2>
+
+    <!-- Input boxes -->
+    <label>Wht do u want him to do more?</label>
+    <input type="text" id="customMessage"><br><br>
+
+    <label>Ur name</label>
+    <input type="text" id="friendName"><br><br>
+
+    <button onclick="makeWish()">Thank This man</button>
+
+    <h2 id="output"></h2>
+
+    <script>
+        function makeWish() {
+            // get values from the input boxes
+            var name = document.getElementById("friendName").value;
+            var message = document.getElementById("customMessage").value;
+
+            // simple birthday wish
+            var wishText = "Thank u karib for helping " + name + " and wants u to " + message +" :)";
+
+            // show the wish inside <h2 id="output">
+            document.getElementById("output").innerText = wishText;
+        }
+    </script>
+</body>
++
+</html>
